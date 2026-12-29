@@ -1,9 +1,9 @@
 cask "quota2api" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.6.2"
-  sha256 arm:   "a179d260393db31802d49c9c973f794b320a5f2fcbf96133ad6f373ec76b31d6",
-         intel: "7cc1bd68df6ac58dbcc5e13bb94fd8c905e883aeb437b8fe10ab39c900632bb9"
+  version "1.6.3"
+  sha256 arm:   "44055cc1bb6de98d457a8276286bb3781e1fe378c29d880919f1d4dc9e41e770",
+         intel: "5b25b97ebfb698e496fc86176e78bfc7cb1a879ff0e156bccf056339ec2de97f"
 
   url "https://github.com/margrop/Quota2API/releases/download/v#{version}/Quota2API-#{version}-mac-#{arch}.dmg"
   name "Quota2API"
