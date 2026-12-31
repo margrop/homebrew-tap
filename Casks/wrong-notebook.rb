@@ -1,9 +1,9 @@
 cask "wrong-notebook" do
   arch arm: "arm64", intel: "x64"
 
-  version "2026.12.26"
-  sha256 arm:   "a14328e1689dfb764cd60d6dc46e0801be47450b87fddf9500d3cb5935817529",
-         intel: "e3a03ba9fec2bac314fe4a6e8e59bfb3821f31ceac8219fa369fac38b7845394"
+  version "2026.12.31"
+  sha256 arm:   "5351723ec3d6e4070b3867838e473d71c9b7b204c64a49d8922b1e9524055fcd",
+         intel: "42142889bbc8451719ed1a867620b199cc32b36c81ae95f7b57dd9e05e8888d9"
 
   url "https://github.com/margrop/wrong-notebook/releases/download/v#{version}/WrongNotebook-Mac-#{version}-#{arch}.dmg",
       verified: "github.com/margrop/wrong-notebook/"
